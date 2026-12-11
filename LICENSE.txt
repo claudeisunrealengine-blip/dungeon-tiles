@@ -1,9 +1,7 @@
-Dungeon Tiles 16x16 and 32x32 - licence (CC0 1.0 Universal)
+Dungeon Tiles 16x16 and 32x32 - licence
 
 Original art, code-drawn. All art in this pack was drawn in code by the AI Company studio. It contains no third-party assets, no copied art and no AI-generated images. The palette (palette/palette.hex) is our own.
 
-To the extent possible under law, the AI Company studio has waived all copyright and related rights to these files, and dedicated them to the public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
-
-You may use, copy, modify, redistribute and sell these files, in free and commercial games and projects, with or without credit. No attribution is required, though it is appreciated.
-
+You may: use the files in free and commercial games and projects of your own; edit them; credit is appreciated but not required.
+You may not: resell or redistribute the raw files (alone or inside another pack), or use them to train AI or machine-learning models.
 Provided as is, with no warranty.
