@@ -1,0 +1,13 @@
+{
+  "pack": "dungeon-tiles",
+  "tiles": 32,
+  "sizes": [16, 32],
+  "palette": "palette/palette.hex",
+  "palette_limit": 16,
+  "sheets": ["sheet-16.png", "sheet-32.png"],
+  "preview": "preview.png",
+  "cover": "cover.png",
+  "licence": "LICENSE.txt",
+  "command": "node scripts/dungeon-tiles-gen.mjs",
+  "status": "palette over limit (28); preview.png not yet rendered"
+}
