@@ -2,6 +2,8 @@
 
 Original art, drawn in code. Licence: CC0 1.0 Universal (see LICENSE.txt).
 
+Full pack on Ko-fi: https://ko-fi.com/s/2fd31c2d4a
+
 ## Files
 
 - tiles-16/<group>/<name>.png   32 tiles at 16x16 (floor, walls, doors-stairs, features, liquids, props)
